@@ -1,0 +1,18 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary notebook inspection script
+inspect_notebook.py
+
+# Environment/secrets
+.env
+
+# Large datasets
+data/
